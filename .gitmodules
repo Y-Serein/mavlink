@@ -1,4 +1,4 @@
 [submodule "pymavlink"]
 	path = pymavlink
 	url = ../pymavlink.git
-	branch = main
+	branch = private16
